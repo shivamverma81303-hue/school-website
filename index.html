@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Government Senior Secondary School Sector 45A</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+color:#00d4ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('gate.jpg');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:900px;
+padding:20px;
+}
+
+.hero h1{
+font-size:5rem;
+font-family:'Montserrat',sans-serif;
+font-weight:800;
+background:linear-gradient(90deg,#fff,#00d4ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:float 3s infinite;
+}
+
+.hero p{
+font-size:1.5rem;
+margin-top:20px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 40px;
+background:linear-gradient(45deg,#00d4ff,#00ff88);
+border-radius:50px;
+text-decoration:none;
+color:black;
+font-weight:700;
+}
+
+section{
+padding:100px 8%;
+}
+
+.title{
+font-size:3rem;
+text-align:center;
+margin-bottom:40px;
+color:#00d4ff;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.stat{
+background:rgba(255,255,255,.08);
+padding:30px;
+text-align:center;
+border-radius:20px;
+}
+
+.stat h2{
+font-size:3rem;
+color:#00ff88;
+}
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.8rem;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">GSSS 45A</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Government Senior Secondary School</h1>
+
+<p>Sector 45A, Chandigarh</p>
+
+<a href="#about" class="btn">Explore School</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About School</h2>
+
+<div class="card">
+
+<p>
+Government Senior Secondary School Sector 45A Chandigarh provides quality education and overall development of students through academics, sports, discipline and skill development programs.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">School Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>1500+</h2>
+<p>Students</p>
+</div>
+
+<div class="stat">
+<h2>70+</h2>
+<p>Teachers</p>
+</div>
+
+<div class="stat">
+<h2>100%</h2>
+<p>Dedication</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">School Gallery</h2>
+
+<div class="gallery">
+
+<img src="gate.jpg">
+<img src="classroom.jpg">
+<img src="lab.jpg">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="card">
+
+<p>📍 Sector 45A, Chandigarh - 160047</p>
+<br>
+<p>☎ 0172 267 6028</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Government Senior Secondary School Sector 45A Chandigarh
+
+</footer>
+
+</body>
+</html>
